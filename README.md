@@ -282,11 +282,11 @@ Queries the Google Cloud Service Usage API to report current "Requests Per Minut
 *   **Requires:** `gcloud` authentication and `GCP_PROJECT_ID`.
 
 <!-- START_QUOTA_OUTPUT -->
-產生時間: 2026-11-23 04:13:48 CST
+產生時間: 2026-11-30 04:40:02 CST
 
 ```text
 -------------------------------------------------------------------------------------
-Global                         | 15              | 30000           | -1             
+Global                         | 360             | 30000           | -1             
 gemini-2.0-flash               | 10000           | -1              | 10000000       
 gemini-2.0-flash-lite          | 20000           | -1              | 10000000       
 gemini-2.0-flash-live          | -1              | -1              | 10000000       
